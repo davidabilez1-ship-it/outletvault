@@ -169,6 +169,12 @@ export default function Home() {
             >
               Device #2
             </Link>
+            <Link
+              href="/device3"
+              className="w-36 h-[4.25rem] sm:w-44 sm:h-[5.25rem] flex items-center justify-center rounded-2xl bg-gradient-to-br from-sky-600 to-blue-900 text-white text-base font-semibold text-center px-4 hover:opacity-90 transition-all shadow-lg shadow-blue-950/60"
+            >
+              Device #3
+            </Link>
           </div>
         </div>
 
