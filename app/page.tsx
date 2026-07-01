@@ -76,6 +76,21 @@ function StarField() {
 
 
 
+const GOFUND_URL = "https://gofund.me/2b79bd63c";
+
+function GoFundButton() {
+  return (
+    <a
+      href={GOFUND_URL}
+      target="_blank"
+      rel="noopener noreferrer"
+      className="inline-flex items-center gap-2 transition-all rounded-full bg-gradient-to-r from-sky-500 to-blue-700 px-7 py-3 text-white text-sm font-semibold shadow-lg shadow-blue-950/50 hover:opacity-90"
+    >
+      Go Fund Me
+    </a>
+  );
+}
+
 export default function Home() {
   const [showBubble, setShowBubble] = useState(false);
   const [showAbout, setShowAbout] = useState(false);
@@ -178,13 +193,17 @@ export default function Home() {
           </div>
         </div>
 
-        <div className="flex flex-col items-center gap-2.5 text-center">
-          <p className="text-sky-100/70 text-sm sm:text-base leading-relaxed max-w-lg">
-            Outlet Vault starts with the most elegant portable outlet ever made — universal power for every device — and builds toward a future where clean, lasting energy fits in your pocket. Power that never leaves your side.
-          </p>
-          <p className="text-[0.7rem] text-sky-300/40 tracking-[0.15em] uppercase">
-            50% of every dollar goes to helping homeless people.
-          </p>
+        <div className="flex flex-col items-center gap-6 text-center">
+          <div className="flex flex-col items-center gap-2.5">
+            <p className="text-sky-100/70 text-sm sm:text-base leading-relaxed max-w-lg">
+              Outlet Vault starts with the most elegant portable outlet ever made — universal power for every device — and builds toward a future where clean, lasting energy fits in your pocket. Power that never leaves your side.
+            </p>
+            <p className="text-[0.7rem] text-sky-300/40 tracking-[0.15em] uppercase">
+              50% of every dollar goes to helping homeless people.
+            </p>
+          </div>
+
+          <GoFundButton />
         </div>
       </main>
     </div>
