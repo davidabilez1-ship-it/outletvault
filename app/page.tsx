@@ -178,7 +178,14 @@ export default function Home() {
           </div>
         </div>
 
-        <div />
+        <div className="flex flex-col items-center gap-2.5 text-center">
+          <p className="text-sky-100/70 text-sm sm:text-base leading-relaxed max-w-lg">
+            Outlet Vault starts with the most elegant portable outlet ever made — universal power for every device — and builds toward a future where clean, lasting energy fits in your pocket. Power that never leaves your side.
+          </p>
+          <p className="text-[0.7rem] text-sky-300/40 tracking-[0.15em] uppercase">
+            50% of every dollar goes to helping homeless people.
+          </p>
+        </div>
       </main>
     </div>
   );
